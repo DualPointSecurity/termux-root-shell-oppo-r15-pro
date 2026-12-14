@@ -4,7 +4,6 @@
 #   rootsh                 # interactive root shell (bash)
 #   rootsh bash            # interactive root bash
 #   rootsh sh              # interactive root sh
-#   rootsh daemon          # start the root manager daemon (rootd)
 #   rootsh 'id; uname -a'  # run one command as root
 #
 # Rooted via the KGSL physical-R/W exploit (patches cred + verified_boot_state=1).
@@ -35,13 +34,7 @@ is_shell() {
 MODE=cmd
 SHELLBIN=
 STAGE_CMD=
-DAEMON=0
-if [ "$#" -ge 1 ] && { [ "$1" = daemon ] || [ "$1" = --daemon ]; }; then
-    DAEMON=1
-    MGID=$(/system/bin/pm list packages -U com.rootsh.manager 2>/dev/null | /system/bin/sed -n 's/.*uid:\([0-9]*\).*/\1/p')
-    [ -n "$MGID" ] || MGID=-1
-    CMD="/system/bin/sh '$DIR/startd.sh' '$MGID' '$DIR'"
-elif [ "$#" -eq 0 ]; then
+if [ "$#" -eq 0 ]; then
     MODE=shell
     if [ -x "$PREFIX_DIR/bin/bash" ]; then SHELLBIN="$PREFIX_DIR/bin/bash"; else SHELLBIN=/system/bin/sh; fi
 elif [ "$#" -eq 1 ] && is_shell "$1"; then
@@ -85,20 +78,11 @@ while [ "$attempt" -lt "$MAX" ]; do
         if [ -f "$SENT" ]; then rc=$(cat "$RCF" 2>/dev/null); rm -f "$OUTF" "$RCF" "$SENT" "$LOG"; exit "${rc:-0}"; fi
     else
         PAYLOAD="umask 022; export PATH=$RPATH; export HOME=$HOME_DIR; export PREFIX=$PREFIX_DIR; { $CMD ; } >'$OUTF' 2>&1; __rc=\$?; echo \$__rc > '$RCF'; : > '$SENT'"
-        if [ "$DAEMON" = 1 ]; then echo "rootsh: attempt $attempt/$MAX - starting root daemon..." >&2
-        else echo "rootsh: attempt $attempt/$MAX - running as root..." >&2; fi
+        echo "rootsh: attempt $attempt/$MAX - running as root..." >&2
         KG_CMD="$PAYLOAD" "$EXE" </dev/null >"$LOG" 2>&1
         if [ -f "$SENT" ]; then
             cat "$OUTF" 2>/dev/null
             rc=$(cat "$RCF" 2>/dev/null); [ -z "$rc" ] && rc=0
-            if [ "$DAEMON" = 1 ]; then
-                st=""
-                [ -x /data/local/tmp/rootsu ] && st=$(/data/local/tmp/rootsu 2>/dev/null || true)
-                case "$st" in
-                    *uid0=1*) echo "rootsh: rootd is running ($st)";;
-                    *) echo "rootsh: warning: rootd not reachable; see /data/local/tmp/.rootsh/rootd.log"; rc=1;;
-                esac
-            fi
             rm -f "$OUTF" "$RCF" "$SENT" "$LOG"
             exit "$rc"
         fi
