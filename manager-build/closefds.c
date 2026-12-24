@@ -1,1 +1,26 @@
-Ly8gQ2xvc2UgYWxsIGRlc2NyaXB0b3JzID4gMiB0aGVuIGV4ZWMuCiNpbmNsdWRlIDx1bmlzdGQuaD4KI2luY2x1ZGUgPHN0ZGxpYi5oPgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPGVycm5vLmg+CiNpbmNsdWRlIDxzdHJpbmcuaD4KI2luY2x1ZGUgPGRpcmVudC5oPgppbnQgbWFpbihpbnQgYXJnYywgY2hhciAqKmFyZ3YpIHsKICAgIGlmIChhcmdjIDwgMikgcmV0dXJuIDA7CiAgICBpbnQgZGZkID0gLTE7CiAgICBESVIgKmQgPSBvcGVuZGlyKCIvcHJvYy9zZWxmL2ZkIik7CiAgICBpZiAoZCkgewogICAgICAgIGRmZCA9IGRpcmZkKGQpOwogICAgICAgIHN0cnVjdCBkaXJlbnQgKmU7CiAgICAgICAgd2hpbGUgKChlID0gcmVhZGRpcihkKSkpIHsKICAgICAgICAgICAgaW50IGZkID0gYXRvaShlLT5kX25hbWUpOwogICAgICAgICAgICBpZiAoZmQgPiAyICYmIGZkICE9IGRmZCkgY2xvc2UoZmQpOwogICAgICAgIH0KICAgICAgICBjbG9zZWRpcihkKTsKICAgIH0gZWxzZSB7CiAgICAgICAgZm9yIChpbnQgZmQgPSAzOyBmZCA8IDI1NjsgZmQrKykgY2xvc2UoZmQpOwogICAgfQogICAgZXhlY3YoYXJndlsxXSwgJmFyZ3ZbMV0pOwogICAgZnByaW50ZihzdGRlcnIsICJjbG9zZWZkcyBleGVjdiglcyk6ICVzXG4iLCBhcmd2WzFdLCBzdHJlcnJvcihlcnJubykpOwogICAgcmV0dXJuIDEyNzsKfQo=
+// Close all descriptors > 2 then exec.
+#include <unistd.h>
+#include <stdlib.h>
+#include <stdio.h>
+#include <errno.h>
+#include <string.h>
+#include <dirent.h>
+int main(int argc, char **argv) {
+    if (argc < 2) return 0;
+    int dfd = -1;
+    DIR *d = opendir("/proc/self/fd");
+    if (d) {
+        dfd = dirfd(d);
+        struct dirent *e;
+        while ((e = readdir(d))) {
+            int fd = atoi(e->d_name);
+            if (fd > 2 && fd != dfd) close(fd);
+        }
+        closedir(d);
+    } else {
+        for (int fd = 3; fd < 256; fd++) close(fd);
+    }
+    execv(argv[1], &argv[1]);
+    fprintf(stderr, "closefds execv(%s): %s\n", argv[1], strerror(errno));
+    return 127;
+}

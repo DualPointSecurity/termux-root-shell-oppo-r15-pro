@@ -1,1 +1,18 @@
-I2luY2x1ZGUgPHVuaXN0ZC5oPgojaW5jbHVkZSA8c3RkbGliLmg+CiNpbmNsdWRlIDxzdGRpby5oPgojaW5jbHVkZSA8ZXJybm8uaD4KI2luY2x1ZGUgPHN0cmluZy5oPgppbnQgbWFpbihpbnQgYXJnYywgY2hhciAqKmFyZ3YpIHsKICAgIGlmIChhcmdjIDwgNCkgcmV0dXJuIDI7CiAgICBmcHJpbnRmKHN0ZGVyciwgInN0YXJ0IHVpZD0lZFxuIiwgZ2V0dWlkKCkpOwogICAgRklMRSAqZiA9IGZvcGVuKCIvcHJvYy9zZWxmL2F0dHIvY3VycmVudCIsICJ3Iik7CiAgICBmcHJpbnRmKHN0ZGVyciwgImZvcGVuPSVwXG4iLCAodm9pZCopZik7CiAgICBpZiAoZikgeyBmcHJpbnRmKHN0ZGVyciwgIndyb3RlPSVkXG4iLCBmcHJpbnRmKGYsICIlcyIsIGFyZ3ZbM10pKTsgZmNsb3NlKGYpOyB9CiAgICB1aWRfdCB1ID0gKHVpZF90KWF0b2koYXJndlsxXSk7CiAgICBmcHJpbnRmKHN0ZGVyciwgInNldGdpZD0lZFxuIiwgc2V0Z2lkKHUpKTsKICAgIGZwcmludGYoc3RkZXJyLCAic2V0dWlkPSVkIGVycm5vPSVkXG4iLCBzZXR1aWQodSksIGVycm5vKTsKICAgIGV4ZWN2KGFyZ3ZbMl0sICZhcmd2WzJdKTsKICAgIGZwcmludGYoc3RkZXJyLCAiZXhlY3Y6ICVzXG4iLCBzdHJlcnJvcihlcnJubykpOwogICAgcmV0dXJuIDU7Cn0K
+#include <unistd.h>
+#include <stdlib.h>
+#include <stdio.h>
+#include <errno.h>
+#include <string.h>
+int main(int argc, char **argv) {
+    if (argc < 4) return 2;
+    fprintf(stderr, "start uid=%d\n", getuid());
+    FILE *f = fopen("/proc/self/attr/current", "w");
+    fprintf(stderr, "fopen=%p\n", (void*)f);
+    if (f) { fprintf(stderr, "wrote=%d\n", fprintf(f, "%s", argv[3])); fclose(f); }
+    uid_t u = (uid_t)atoi(argv[1]);
+    fprintf(stderr, "setgid=%d\n", setgid(u));
+    fprintf(stderr, "setuid=%d errno=%d\n", setuid(u), errno);
+    execv(argv[2], &argv[2]);
+    fprintf(stderr, "execv: %s\n", strerror(errno));
+    return 5;
+}

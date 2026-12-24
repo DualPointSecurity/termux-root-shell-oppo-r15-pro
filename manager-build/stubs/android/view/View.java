@@ -1,1 +1,1 @@
-cGFja2FnZSBhbmRyb2lkLnZpZXc7IHB1YmxpYyBjbGFzcyBWaWV3IHsgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTEFZRVJfVFlQRV9TT0ZUV0FSRSA9IDE7IHB1YmxpYyB2b2lkIHNldExheWVyVHlwZShpbnQgdHlwZSwgT2JqZWN0IHBhaW50KSB7fSB9Cg==
+package android.view; public class View { public static final int LAYER_TYPE_SOFTWARE = 1; public void setLayerType(int type, Object paint) {} }

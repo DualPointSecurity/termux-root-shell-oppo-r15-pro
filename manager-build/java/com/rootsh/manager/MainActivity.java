@@ -1,1 +1,88 @@
-cGFja2FnZSBjb20ucm9vdHNoLm1hbmFnZXI7CgppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHk7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yOwppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGU7CmltcG9ydCBhbmRyb2lkLnZpZXcuR3Jhdml0eTsKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXA7CmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJTZXR0aW5nczsKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYlZpZXc7CmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJWaWV3Q2xpZW50OwppbXBvcnQgYW5kcm9pZC53aWRnZXQuRnJhbWVMYXlvdXQ7CmltcG9ydCBhbmRyb2lkLndpZGdldC5Qcm9ncmVzc0JhcjsKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlRleHRWaWV3OwoKcHVibGljIGNsYXNzIE1haW5BY3Rpdml0eSBleHRlbmRzIEFjdGl2aXR5IHsKICAgIHByaXZhdGUgV2ViVmlldyB3ZWI7CiAgICBwcml2YXRlIFJvb3RCcmlkZ2UgYnJpZGdlOwogICAgcHJpdmF0ZSBGcmFtZUxheW91dCByb290OwogICAgcHJpdmF0ZSBWaWV3R3JvdXAgc3BsYXNoOwoKICAgIEBPdmVycmlkZQogICAgcHVibGljIHZvaWQgb25DcmVhdGUoQnVuZGxlIHNhdmVkSW5zdGFuY2VTdGF0ZSkgewogICAgICAgIHN1cGVyLm9uQ3JlYXRlKHNhdmVkSW5zdGFuY2VTdGF0ZSk7CiAgICAgICAgZ2V0V2luZG93KCkuc2V0U3RhdHVzQmFyQ29sb3IoQ29sb3IucGFyc2VDb2xvcigiIzBmMTExNSIpKTsKICAgICAgICBnZXRXaW5kb3coKS5zZXROYXZpZ2F0aW9uQmFyQ29sb3IoQ29sb3IucGFyc2VDb2xvcigiIzEyMTYxZCIpKTsKCiAgICAgICAgcm9vdCA9IG5ldyBGcmFtZUxheW91dCh0aGlzKTsKICAgICAgICByb290LnNldEJhY2tncm91bmRDb2xvcihDb2xvci5wYXJzZUNvbG9yKCIjMGYxMTE1IikpOwogICAgICAgIHNwbGFzaCA9IG5ldyBGcmFtZUxheW91dCh0aGlzKTsKICAgICAgICBzcGxhc2guc2V0QmFja2dyb3VuZENvbG9yKENvbG9yLnBhcnNlQ29sb3IoIiMwZjExMTUiKSk7CiAgICAgICAgVGV4dFZpZXcgbGFiZWwgPSBuZXcgVGV4dFZpZXcodGhpcyk7CiAgICAgICAgbGFiZWwuc2V0VGV4dCgiUm9vdCBNYW5hZ2VyIik7CiAgICAgICAgbGFiZWwuc2V0VGV4dENvbG9yKENvbG9yLnBhcnNlQ29sb3IoIiMzZGRjODQiKSk7CiAgICAgICAgbGFiZWwuc2V0VGV4dFNpemUoMjApOwogICAgICAgIGxhYmVsLnNldEdyYXZpdHkoR3Jhdml0eS5DRU5URVIpOwogICAgICAgIFByb2dyZXNzQmFyIHBiID0gbmV3IFByb2dyZXNzQmFyKHRoaXMpOwogICAgICAgIEZyYW1lTGF5b3V0LkxheW91dFBhcmFtcyBscCA9IG5ldyBGcmFtZUxheW91dC5MYXlvdXRQYXJhbXMoCiAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLldSQVBfQ09OVEVOVCwgVmlld0dyb3VwLkxheW91dFBhcmFtcy5XUkFQX0NPTlRFTlQsIEdyYXZpdHkuQ0VOVEVSKTsKICAgICAgICBscC50b3BNYXJnaW4gPSA5MDsKICAgICAgICBzcGxhc2guYWRkVmlldyhsYWJlbCwgbmV3IEZyYW1lTGF5b3V0LkxheW91dFBhcmFtcygKICAgICAgICAgICAgICAgIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuV1JBUF9DT05URU5ULCBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLldSQVBfQ09OVEVOVCwgR3Jhdml0eS5DRU5URVIpKTsKICAgICAgICBzcGxhc2guYWRkVmlldyhwYiwgbHApOwogICAgICAgIHJvb3QuYWRkVmlldyhzcGxhc2gsIG5ldyBGcmFtZUxheW91dC5MYXlvdXRQYXJhbXMoCiAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCwgVmlld0dyb3VwLkxheW91dFBhcmFtcy5NQVRDSF9QQVJFTlQpKTsKICAgICAgICBzZXRDb250ZW50Vmlldyhyb290KTsKCiAgICAgICAgd2ViID0gbmV3IFdlYlZpZXcodGhpcyk7CiAgICAgICAgV2ViU2V0dGluZ3MgcyA9IHdlYi5nZXRTZXR0aW5ncygpOwogICAgICAgIHMuc2V0SmF2YVNjcmlwdEVuYWJsZWQodHJ1ZSk7CiAgICAgICAgcy5zZXRBbGxvd0ZpbGVBY2Nlc3ModHJ1ZSk7CiAgICAgICAgcy5zZXREb21TdG9yYWdlRW5hYmxlZCh0cnVlKTsKICAgICAgICBzLnNldFN1cHBvcnRab29tKGZhbHNlKTsKICAgICAgICBzLnNldEJ1aWx0SW5ab29tQ29udHJvbHMoZmFsc2UpOwogICAgICAgIGJyaWRnZSA9IG5ldyBSb290QnJpZGdlKHRoaXMsIG5ldyBSdW5uYWJsZSgpIHsKICAgICAgICAgICAgcHVibGljIHZvaWQgcnVuKCkgewogICAgICAgICAgICAgICAgc3BsYXNoLnNldFZpc2liaWxpdHkoYW5kcm9pZC52aWV3LlZpZXcuR09ORSk7CiAgICAgICAgICAgICAgICB3ZWIuc2V0VmlzaWJpbGl0eShhbmRyb2lkLnZpZXcuVmlldy5WSVNJQkxFKTsKICAgICAgICAgICAgfQogICAgICAgIH0pOwogICAgICAgIHdlYi5hZGRKYXZhc2NyaXB0SW50ZXJmYWNlKGJyaWRnZSwgIlJPT1QiKTsKICAgICAgICBicmlkZ2Uuc2V0V2ViVmlldyh3ZWIpOwogICAgICAgIHdlYi5zZXRXZWJWaWV3Q2xpZW50KG5ldyBXZWJWaWV3Q2xpZW50KCkpOwogICAgICAgIHJvb3QuYWRkVmlldyh3ZWIsIG5ldyBGcmFtZUxheW91dC5MYXlvdXRQYXJhbXMoCiAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCwgVmlld0dyb3VwLkxheW91dFBhcmFtcy5NQVRDSF9QQVJFTlQpKTsKICAgICAgICB3ZWIuc2V0VmlzaWJpbGl0eShhbmRyb2lkLnZpZXcuVmlldy5JTlZJU0lCTEUpOwogICAgICAgIHdlYi5sb2FkVXJsKCJmaWxlOi8vL2FuZHJvaWRfYXNzZXQvaW5kZXguaHRtbCIpOwogICAgICAgIC8vIEZhbGxiYWNrIGluIGNhc2UgdGhlIEpTIHJlYWR5IHNpZ25hbCBuZXZlciBhcnJpdmVzLgogICAgICAgIHdlYi5wb3N0RGVsYXllZChuZXcgUnVubmFibGUoKSB7CiAgICAgICAgICAgIHB1YmxpYyB2b2lkIHJ1bigpIHsKICAgICAgICAgICAgICAgIGlmIChzcGxhc2guZ2V0VmlzaWJpbGl0eSgpID09IGFuZHJvaWQudmlldy5WaWV3LlZJU0lCTEUpIHsKICAgICAgICAgICAgICAgICAgICBzcGxhc2guc2V0VmlzaWJpbGl0eShhbmRyb2lkLnZpZXcuVmlldy5HT05FKTsKICAgICAgICAgICAgICAgICAgICB3ZWIuc2V0VmlzaWJpbGl0eShhbmRyb2lkLnZpZXcuVmlldy5WSVNJQkxFKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0sIDUwMDApOwoKICAgICAgICAvLyBQcmVjb21wdXRlIHRoZSBhcHAgbGlzdCBpbiB0aGUgYmFja2dyb3VuZCBzbyBST09ULmFwcHMoKSBuZXZlciBibG9ja3MgSlMuCiAgICAgICAgbmV3IFRocmVhZChuZXcgUnVubmFibGUoKSB7CiAgICAgICAgICAgIHB1YmxpYyB2b2lkIHJ1bigpIHsgYnJpZGdlLnByZXdhcm1BcHBzKCk7IH0KICAgICAgICB9LCAiYXBwY2FjaGUiKS5zdGFydCgpOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIHZvaWQgb25CYWNrUHJlc3NlZCgpIHsKICAgICAgICBpZiAod2ViICE9IG51bGwgJiYgd2ViLmNhbkdvQmFjaygpKSB3ZWIuZ29CYWNrKCk7CiAgICAgICAgZWxzZSBzdXBlci5vbkJhY2tQcmVzc2VkKCk7CiAgICB9Cn0K
+package com.rootsh.manager;
+
+import android.app.Activity;
+import android.graphics.Color;
+import android.os.Bundle;
+import android.view.Gravity;
+import android.view.ViewGroup;
+import android.webkit.WebSettings;
+import android.webkit.WebView;
+import android.webkit.WebViewClient;
+import android.widget.FrameLayout;
+import android.widget.ProgressBar;
+import android.widget.TextView;
+
+public class MainActivity extends Activity {
+    private WebView web;
+    private RootBridge bridge;
+    private FrameLayout root;
+    private ViewGroup splash;
+
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        getWindow().setStatusBarColor(Color.parseColor("#0f1115"));
+        getWindow().setNavigationBarColor(Color.parseColor("#12161d"));
+
+        root = new FrameLayout(this);
+        root.setBackgroundColor(Color.parseColor("#0f1115"));
+        splash = new FrameLayout(this);
+        splash.setBackgroundColor(Color.parseColor("#0f1115"));
+        TextView label = new TextView(this);
+        label.setText("Root Manager");
+        label.setTextColor(Color.parseColor("#3ddc84"));
+        label.setTextSize(20);
+        label.setGravity(Gravity.CENTER);
+        ProgressBar pb = new ProgressBar(this);
+        FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER);
+        lp.topMargin = 90;
+        splash.addView(label, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER));
+        splash.addView(pb, lp);
+        root.addView(splash, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+        setContentView(root);
+
+        web = new WebView(this);
+        WebSettings s = web.getSettings();
+        s.setJavaScriptEnabled(true);
+        s.setAllowFileAccess(true);
+        s.setDomStorageEnabled(true);
+        s.setSupportZoom(false);
+        s.setBuiltInZoomControls(false);
+        bridge = new RootBridge(this, new Runnable() {
+            public void run() {
+                splash.setVisibility(android.view.View.GONE);
+                web.setVisibility(android.view.View.VISIBLE);
+            }
+        });
+        web.addJavascriptInterface(bridge, "ROOT");
+        bridge.setWebView(web);
+        web.setWebViewClient(new WebViewClient());
+        root.addView(web, new FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+        web.setVisibility(android.view.View.INVISIBLE);
+        web.loadUrl("file:///android_asset/index.html");
+        // Fallback in case the JS ready signal never arrives.
+        web.postDelayed(new Runnable() {
+            public void run() {
+                if (splash.getVisibility() == android.view.View.VISIBLE) {
+                    splash.setVisibility(android.view.View.GONE);
+                    web.setVisibility(android.view.View.VISIBLE);
+                }
+            }
+        }, 5000);
+
+        // Precompute the app list in the background so ROOT.apps() never blocks JS.
+        new Thread(new Runnable() {
+            public void run() { bridge.prewarmApps(); }
+        }, "appcache").start();
+    }
+
+    @Override
+    public void onBackPressed() {
+        if (web != null && web.canGoBack()) web.goBack();
+        else super.onBackPressed();
+    }
+}

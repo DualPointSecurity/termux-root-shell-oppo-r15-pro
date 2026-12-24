@@ -1,1 +1,12 @@
-cGFja2FnZSBhbmRyb2lkLndlYmtpdDsKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0OwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXc7CnB1YmxpYyBjbGFzcyBXZWJWaWV3IGV4dGVuZHMgVmlldyB7CiAgcHVibGljIFdlYlZpZXcoQ29udGV4dCBjKSB7fQogIHB1YmxpYyBXZWJTZXR0aW5ncyBnZXRTZXR0aW5ncygpIHsgcmV0dXJuIG51bGw7IH0KICBwdWJsaWMgdm9pZCBzZXRXZWJWaWV3Q2xpZW50KFdlYlZpZXdDbGllbnQgYykge30KICBwdWJsaWMgdm9pZCBhZGRKYXZhc2NyaXB0SW50ZXJmYWNlKE9iamVjdCBvLCBTdHJpbmcgbmFtZSkge30KICBwdWJsaWMgdm9pZCBsb2FkVXJsKFN0cmluZyB1cmwpIHt9CiAgcHVibGljIGJvb2xlYW4gY2FuR29CYWNrKCkgeyByZXR1cm4gZmFsc2U7IH0KICBwdWJsaWMgdm9pZCBnb0JhY2soKSB7fQp9Cg==
+package android.webkit;
+import android.content.Context;
+import android.view.View;
+public class WebView extends View {
+  public WebView(Context c) {}
+  public WebSettings getSettings() { return null; }
+  public void setWebViewClient(WebViewClient c) {}
+  public void addJavascriptInterface(Object o, String name) {}
+  public void loadUrl(String url) {}
+  public boolean canGoBack() { return false; }
+  public void goBack() {}
+}

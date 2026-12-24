@@ -1,1 +1,40 @@
-Ly8gQ2hlY2sgdGhlIHJvb3RkIFVuaXggc29ja2V0IHdpdGggYSByZWFsIFNUQVRVUyByZXF1ZXN0IChzaG9ydCB0aW1lb3V0KS4KLy8gUnVucyBhcyB1aWQgMCB3aXRoIGJpb25pYyBsaW5rZXI7IG5vIFRlcm11eCBkZXBlbmRlbmN5LgojaW5jbHVkZSA8c3lzL3NvY2tldC5oPgojaW5jbHVkZSA8c3lzL3VuLmg+CiNpbmNsdWRlIDx1bmlzdGQuaD4KI2luY2x1ZGUgPGZjbnRsLmg+CiNpbmNsdWRlIDxzaWduYWwuaD4KI2luY2x1ZGUgPHN0ZGlvLmg+CiNpbmNsdWRlIDxzdHJpbmcuaD4KI2luY2x1ZGUgPHBvbGwuaD4KI2luY2x1ZGUgPGVycm5vLmg+CgpzdGF0aWMgdm9pZCBvbl9hbGFybShpbnQgc2lnKSB7ICh2b2lkKXNpZzsgX2V4aXQoMSk7IH0KCmludCBtYWluKGludCBhcmdjLCBjaGFyICoqYXJndikgewogICAgY29uc3QgY2hhciAqcGF0aCA9IChhcmdjID4gMSkgPyBhcmd2WzFdIDogIi9kYXRhL2xvY2FsL3RtcC8ucm9vdHNoL3Jvb3RkLnNvY2siOwogICAgc2lnbmFsKFNJR0FMUk0sIG9uX2FsYXJtKTsKICAgIGFsYXJtKDMpOwogICAgaW50IGZkID0gc29ja2V0KEFGX1VOSVgsIFNPQ0tfU1RSRUFNLCAwKTsKICAgIGlmIChmZCA8IDApIHJldHVybiAyOwogICAgaW50IGZsID0gZmNudGwoZmQsIEZfR0VURkwsIDApOwogICAgZmNudGwoZmQsIEZfU0VURkwsIGZsIHwgT19OT05CTE9DSyk7CiAgICBzdHJ1Y3Qgc29ja2FkZHJfdW4gYTsKICAgIG1lbXNldCgmYSwgMCwgc2l6ZW9mKGEpKTsKICAgIGEuc3VuX2ZhbWlseSA9IEFGX1VOSVg7CiAgICBzdHJuY3B5KGEuc3VuX3BhdGgsIHBhdGgsIHNpemVvZihhLnN1bl9wYXRoKSAtIDEpOwogICAgaW50IHJjID0gY29ubmVjdChmZCwgKHN0cnVjdCBzb2NrYWRkciAqKSZhLCBzaXplb2YoYSkpOwogICAgaWYgKHJjIDwgMCAmJiBlcnJubyAhPSBFSU5QUk9HUkVTUykgeyBjbG9zZShmZCk7IHJldHVybiAzOyB9CiAgICBzdHJ1Y3QgcG9sbGZkIHA7CiAgICBwLmZkID0gZmQ7IHAuZXZlbnRzID0gUE9MTE9VVDsgcC5yZXZlbnRzID0gMDsKICAgIGlmIChwb2xsKCZwLCAxLCAxMjAwKSA8PSAwIHx8IChwLnJldmVudHMgJiBQT0xMRVJSKSkgeyBjbG9zZShmZCk7IHJldHVybiA0OyB9CiAgICBpZiAod3JpdGUoZmQsICJTVEFUVVNcbiIsIDcpICE9IDcpIHsgY2xvc2UoZmQpOyByZXR1cm4gNTsgfQogICAgcC5ldmVudHMgPSBQT0xMSU47IHAucmV2ZW50cyA9IDA7CiAgICBpZiAocG9sbCgmcCwgMSwgMTIwMCkgPD0gMCkgeyBjbG9zZShmZCk7IHJldHVybiA2OyB9CiAgICBjaGFyIGJ1ZlsxMjhdOwogICAgc3NpemVfdCBuID0gcmVhZChmZCwgYnVmLCBzaXplb2YoYnVmKSAtIDEpOwogICAgY2xvc2UoZmQpOwogICAgaWYgKG4gPCA0IHx8IG1lbWNtcChidWYsICIwICIsIDIpICE9IDApIHJldHVybiA3OwogICAgcmV0dXJuIDA7Cn0K
+// Check the rootd Unix socket with a real STATUS request (short timeout).
+// Runs as uid 0 with bionic linker; no Termux dependency.
+#include <sys/socket.h>
+#include <sys/un.h>
+#include <unistd.h>
+#include <fcntl.h>
+#include <signal.h>
+#include <stdio.h>
+#include <string.h>
+#include <poll.h>
+#include <errno.h>
+
+static void on_alarm(int sig) { (void)sig; _exit(1); }
+
+int main(int argc, char **argv) {
+    const char *path = (argc > 1) ? argv[1] : "/data/local/tmp/.rootsh/rootd.sock";
+    signal(SIGALRM, on_alarm);
+    alarm(3);
+    int fd = socket(AF_UNIX, SOCK_STREAM, 0);
+    if (fd < 0) return 2;
+    int fl = fcntl(fd, F_GETFL, 0);
+    fcntl(fd, F_SETFL, fl | O_NONBLOCK);
+    struct sockaddr_un a;
+    memset(&a, 0, sizeof(a));
+    a.sun_family = AF_UNIX;
+    strncpy(a.sun_path, path, sizeof(a.sun_path) - 1);
+    int rc = connect(fd, (struct sockaddr *)&a, sizeof(a));
+    if (rc < 0 && errno != EINPROGRESS) { close(fd); return 3; }
+    struct pollfd p;
+    p.fd = fd; p.events = POLLOUT; p.revents = 0;
+    if (poll(&p, 1, 1200) <= 0 || (p.revents & POLLERR)) { close(fd); return 4; }
+    if (write(fd, "STATUS\n", 7) != 7) { close(fd); return 5; }
+    p.events = POLLIN; p.revents = 0;
+    if (poll(&p, 1, 1200) <= 0) { close(fd); return 6; }
+    char buf[128];
+    ssize_t n = read(fd, buf, sizeof(buf) - 1);
+    close(fd);
+    if (n < 4 || memcmp(buf, "0 ", 2) != 0) return 7;
+    return 0;
+}

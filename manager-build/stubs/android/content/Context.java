@@ -1,1 +1,8 @@
-cGFja2FnZSBhbmRyb2lkLmNvbnRlbnQ7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQucmVzLkFzc2V0TWFuYWdlcjsKcHVibGljIGNsYXNzIENvbnRleHQgewogIHB1YmxpYyBBc3NldE1hbmFnZXIgZ2V0QXNzZXRzKCkgeyByZXR1cm4gbnVsbDsgfQogIHB1YmxpYyBqYXZhLmlvLkZpbGUgZ2V0RmlsZXNEaXIoKSB7IHJldHVybiBudWxsOyB9CiAgcHVibGljIGFuZHJvaWQuY29udGVudC5wbS5QYWNrYWdlTWFuYWdlciBnZXRQYWNrYWdlTWFuYWdlcigpIHsgcmV0dXJuIG51bGw7IH0KICBwdWJsaWMgU3RyaW5nIGdldFBhY2thZ2VOYW1lKCkgeyByZXR1cm4gbnVsbDsgfQp9Cg==
+package android.content;
+import android.content.res.AssetManager;
+public class Context {
+  public AssetManager getAssets() { return null; }
+  public java.io.File getFilesDir() { return null; }
+  public android.content.pm.PackageManager getPackageManager() { return null; }
+  public String getPackageName() { return null; }
+}

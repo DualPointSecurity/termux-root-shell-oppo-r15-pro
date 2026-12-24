@@ -1,1 +1,9 @@
-cGFja2FnZSBhbmRyb2lkLmFwcDsKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0OwppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGU7CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldzsKcHVibGljIGNsYXNzIEFjdGl2aXR5IGV4dGVuZHMgQ29udGV4dCB7CiAgcHVibGljIHZvaWQgb25DcmVhdGUoQnVuZGxlIGIpIHt9CiAgcHVibGljIHZvaWQgc2V0Q29udGVudFZpZXcoVmlldyB2KSB7fQogIHB1YmxpYyB2b2lkIG9uQmFja1ByZXNzZWQoKSB7fQp9Cg==
+package android.app;
+import android.content.Context;
+import android.os.Bundle;
+import android.view.View;
+public class Activity extends Context {
+  public void onCreate(Bundle b) {}
+  public void setContentView(View v) {}
+  public void onBackPressed() {}
+}

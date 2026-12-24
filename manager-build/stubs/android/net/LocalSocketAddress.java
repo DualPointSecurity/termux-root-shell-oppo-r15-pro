@@ -1,1 +1,5 @@
-cGFja2FnZSBhbmRyb2lkLm5ldDsKcHVibGljIGNsYXNzIExvY2FsU29ja2V0QWRkcmVzcyB7CiAgcHVibGljIGVudW0gTmFtZXNwYWNlIHsgRklMRVNZU1RFTSwgQUJTVFJBQ1QsIFJFU0VSVkVEIH0KICBwdWJsaWMgTG9jYWxTb2NrZXRBZGRyZXNzKFN0cmluZyBuYW1lLCBOYW1lc3BhY2UgbnMpIHt9Cn0K
+package android.net;
+public class LocalSocketAddress {
+  public enum Namespace { FILESYSTEM, ABSTRACT, RESERVED }
+  public LocalSocketAddress(String name, Namespace ns) {}
+}

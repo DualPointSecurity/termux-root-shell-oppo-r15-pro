@@ -1,1 +1,4 @@
-cGFja2FnZSBhbmRyb2lkLndlYmtpdDsKaW1wb3J0IGphdmEubGFuZy5hbm5vdGF0aW9uLio7CkBSZXRlbnRpb24oUmV0ZW50aW9uUG9saWN5LlJVTlRJTUUpIEBUYXJnZXQoRWxlbWVudFR5cGUuTUVUSE9EKQpwdWJsaWMgQGludGVyZmFjZSBKYXZhc2NyaXB0SW50ZXJmYWNlIHt9Cg==
+package android.webkit;
+import java.lang.annotation.*;
+@Retention(RetentionPolicy.RUNTIME) @Target(ElementType.METHOD)
+public @interface JavascriptInterface {}

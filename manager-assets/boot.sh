@@ -1,1 +1,72 @@
-IyEvc3lzdGVtL2Jpbi9zaAojIEVtYmVkZGVkIHJvb3QgZGFlbW9uIGxhdW5jaGVyICsgc2VsZi1oZWFsaW5nIGd1YXJkIGZvciBjb20ucm9vdHNoLm1hbmFnZXIuCiMgSW52b2tlZCBhcyB1aWQgMCBieSBrZ3Jvb3Qgd2l0aCBLR19DTUQgc2V0IGJ5IFJvb3RCcmlkZ2UuYm9vdCgpLgojIFNlbGYtY29udGFpbmVkOiAvc3lzdGVtL2JpbiBvbmx5LCBubyBUZXJtdXggZGVwZW5kZW5jeS4Kc2V0IC11CkRJUj0iJHswJS8qfSIKU1RBVEU9L2RhdGEvbG9jYWwvdG1wLy5yb290c2gKU09DSz0iJFNUQVRFL3Jvb3RkLnNvY2siClBJREY9IiRTVEFURS9yb290ZC5waWQiCkdVQVJEUElEPSIkU1RBVEUvcm9vdHBhY2stZ3VhcmQucGlkIgpST09URD0iJERJUi9yb290ZCIKQ0xPU0VGRFM9IiRESVIvY2xvc2VmZHMiClBJTkc9IiRESVIvc29ja3BpbmciCkxPRz0iJFNUQVRFL3Jvb3RwYWNrLWd1YXJkLmxvZyIKbWtkaXIgLXAgIiRTVEFURSIgMj4vZGV2L251bGwKCmlmIFsgIiR7MTotfSIgIT0gIi0tbG9vcCIgXTsgdGhlbgogICAgIyBEZXRhY2ggdGhlIHN1cGVydmlzb3Igc28gdGhlIGtncm9vdCB3b3JrZXIgY2FuIGV4aXQgY2xlYW5seS4KICAgIE1HUl9VSUQ9IiR7MTotMTA1NjB9IgogICAgTUdSX1BLRz0iJHsyOi1jb20ucm9vdHNoLm1hbmFnZXJ9IgogICAgc2V0c2lkIG5vaHVwICIkMCIgLS1sb29wICIkTUdSX1VJRCIgIiRNR1JfUEtHIiA8L2Rldi9udWxsID4iJExPRyIgMj4mMSAmCiAgICBlY2hvICJib290LnNoIGRldGFjaGVkIHBpZD0kISIKICAgIGV4aXQgMApmaQoKTUdSX1VJRD0iJHsyOi0xMDU2MH0iCk1HUl9QS0c9IiR7MzotY29tLnJvb3RzaC5tYW5hZ2VyfSIKZWNobyAiYm9vdC5zaCB1cCBwaWQ9JCQgdWlkPSQoaWQgLXUpIG1ncj0kTUdSX1VJRC8kTUdSX1BLRyIgPj4gIiRMT0ciCgojIFNpbmdsZS1pbnN0YW5jZSBjaGVjazogZG8gbm90IHN0YWNrIGd1YXJkcy4KaWYgWyAtZiAiJEdVQVJEUElEIiBdOyB0aGVuCiAgICBPTEQ9IiQoY2F0ICIkR1VBUkRQSUQiIDI+L2Rldi9udWxsKSIKICAgIGlmIFsgLW4gIiRPTEQiIF0gJiYga2lsbCAtMCAiJE9MRCIgMj4vZGV2L251bGw7IHRoZW4KICAgICAgICBlY2hvICJndWFyZCBhbHJlYWR5IHJ1bm5pbmcgcGlkPSRPTEQiID4+ICIkTE9HIgogICAgICAgIGV4aXQgMAogICAgZmkKZmkKZWNobyAkJCA+ICIkR1VBUkRQSUQiCnBraWxsIC05IC1mICdbcl1vb3RkLWd1YXJkLnNoJyAyPi9kZXYvbnVsbAoKc3RhcnRfZGFlbW9uKCkgewogICAgIyBLaWxsIGV2ZXJ5IHN0YWxlIHJvb3RkIGFuZCBhbnkgVGVybXV4LXNpZGUgZ3VhcmQgc28gb25seSBvbmUgc3VwZXJ2aXNvcgogICAgIyBhbmQgb25lIGxpc3RlbmVyIGV4aXN0LiBwa2lsbCAteCBtYXRjaGVzIGNvbW0gb25seSwgbmV2ZXIgdGhpcyBzaGVsbC4KICAgIHBraWxsIC05IC14IHJvb3RkIDI+L2Rldi9udWxsCiAgICBwa2lsbCAtOSAteCByb290ZC1ndWFyZC5zaCAyPi9kZXYvbnVsbAogICAgcGtpbGwgLTkgLWYgJ1tyXW9vdGQtZ3VhcmQuc2gnIDI+L2Rldi9udWxsCiAgICBzbGVlcCAwLjQKICAgIHJtIC1mICIkU09DSyIgIiRQSURGIiAiJFNUQVRFL2d1YXJkLnBpZCIKICAgIFJPT1RTSF9GT1JFR1JPVU5EPTEgUk9PVFNIX01BTkFHRVJfVUlEPSIkTUdSX1VJRCIgUk9PVFNIX01BTkFHRVJfUEtHPSIkTUdSX1BLRyIgXAogICAgICAgIG5vaHVwICIkQ0xPU0VGRFMiICIkUk9PVEQiIDwvZGV2L251bGwgPiIkU1RBVEUvcm9vdGQuc3RhcnQubG9nIiAyPiYxICYKICAgIGVjaG8gJCEgPiAiJFBJREYiCiAgICBpPTAKICAgIHdoaWxlIFsgIiRpIiAtbHQgOCBdOyBkbwogICAgICAgIGlmIFsgLXggIiRQSU5HIiBdICYmICIkUElORyIgIiRTT0NLIjsgdGhlbgogICAgICAgICAgICBlY2hvICJkYWVtb24gb25saW5lIHBpZD0kKGNhdCAiJFBJREYiKSIgPj4gIiRMT0ciCiAgICAgICAgICAgIHJldHVybiAwCiAgICAgICAgZmkKICAgICAgICBpPSQoKGkrMSkpCiAgICAgICAgc2xlZXAgMC41CiAgICBkb25lCiAgICBlY2hvICJkYWVtb24gc3RhcnQgd2FpdGVkIChwaWQ9JChjYXQgIiRQSURGIiAyPi9kZXYvbnVsbCkpIiA+PiAiJExPRyIKICAgIHJldHVybiAxCn0KCndoaWxlIDo7IGRvCiAgICBQPSIkKGNhdCAiJFBJREYiIDI+L2Rldi9udWxsKSIKICAgIGlmIFsgLXogIiRQIiBdIHx8ICEga2lsbCAtMCAiJFAiIDI+L2Rldi9udWxsIHx8IFsgISAtUyAiJFNPQ0siIF0gfHwgISAiJFBJTkciICIkU09DSyI7IHRoZW4KICAgICAgICBlY2hvICJkYWVtb24gZG93biwgcmVzdGFydGluZyIgPj4gIiRMT0ciCiAgICAgICAgc3RhcnRfZGFlbW9uCiAgICBmaQogICAgc2xlZXAgMwpkb25lCg==
+#!/system/bin/sh
+# Embedded root daemon launcher + self-healing guard for com.rootsh.manager.
+# Invoked as uid 0 by kgroot with KG_CMD set by RootBridge.boot().
+# Self-contained: /system/bin only, no Termux dependency.
+set -u
+DIR="${0%/*}"
+STATE=/data/local/tmp/.rootsh
+SOCK="$STATE/rootd.sock"
+PIDF="$STATE/rootd.pid"
+GUARDPID="$STATE/rootpack-guard.pid"
+ROOTD="$DIR/rootd"
+CLOSEFDS="$DIR/closefds"
+PING="$DIR/sockping"
+LOG="$STATE/rootpack-guard.log"
+mkdir -p "$STATE" 2>/dev/null
+
+if [ "${1:-}" != "--loop" ]; then
+    # Detach the supervisor so the kgroot worker can exit cleanly.
+    MGR_UID="${1:-10560}"
+    MGR_PKG="${2:-com.rootsh.manager}"
+    setsid nohup "$0" --loop "$MGR_UID" "$MGR_PKG" </dev/null >"$LOG" 2>&1 &
+    echo "boot.sh detached pid=$!"
+    exit 0
+fi
+
+MGR_UID="${2:-10560}"
+MGR_PKG="${3:-com.rootsh.manager}"
+echo "boot.sh up pid=$$ uid=$(id -u) mgr=$MGR_UID/$MGR_PKG" >> "$LOG"
+
+# Single-instance check: do not stack guards.
+if [ -f "$GUARDPID" ]; then
+    OLD="$(cat "$GUARDPID" 2>/dev/null)"
+    if [ -n "$OLD" ] && kill -0 "$OLD" 2>/dev/null; then
+        echo "guard already running pid=$OLD" >> "$LOG"
+        exit 0
+    fi
+fi
+echo $$ > "$GUARDPID"
+pkill -9 -f '[r]ootd-guard.sh' 2>/dev/null
+
+start_daemon() {
+    # Kill every stale rootd and any Termux-side guard so only one supervisor
+    # and one listener exist. pkill -x matches comm only, never this shell.
+    pkill -9 -x rootd 2>/dev/null
+    pkill -9 -x rootd-guard.sh 2>/dev/null
+    pkill -9 -f '[r]ootd-guard.sh' 2>/dev/null
+    sleep 0.4
+    rm -f "$SOCK" "$PIDF" "$STATE/guard.pid"
+    ROOTSH_FOREGROUND=1 ROOTSH_MANAGER_UID="$MGR_UID" ROOTSH_MANAGER_PKG="$MGR_PKG" \
+        nohup "$CLOSEFDS" "$ROOTD" </dev/null >"$STATE/rootd.start.log" 2>&1 &
+    echo $! > "$PIDF"
+    i=0
+    while [ "$i" -lt 8 ]; do
+        if [ -x "$PING" ] && "$PING" "$SOCK"; then
+            echo "daemon online pid=$(cat "$PIDF")" >> "$LOG"
+            return 0
+        fi
+        i=$((i+1))
+        sleep 0.5
+    done
+    echo "daemon start waited (pid=$(cat "$PIDF" 2>/dev/null))" >> "$LOG"
+    return 1
+}
+
+while :; do
+    P="$(cat "$PIDF" 2>/dev/null)"
+    if [ -z "$P" ] || ! kill -0 "$P" 2>/dev/null || [ ! -S "$SOCK" ] || ! "$PING" "$SOCK"; then
+        echo "daemon down, restarting" >> "$LOG"
+        start_daemon
+    fi
+    sleep 3
+done

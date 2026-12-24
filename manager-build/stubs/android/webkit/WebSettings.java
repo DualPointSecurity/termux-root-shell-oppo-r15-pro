@@ -1,1 +1,8 @@
-cGFja2FnZSBhbmRyb2lkLndlYmtpdDsKcHVibGljIGNsYXNzIFdlYlNldHRpbmdzIHsKICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBMT0FEX05PX0NBQ0hFID0gMjsKICBwdWJsaWMgdm9pZCBzZXRKYXZhU2NyaXB0RW5hYmxlZChib29sZWFuIGIpIHt9CiAgcHVibGljIHZvaWQgc2V0QWxsb3dGaWxlQWNjZXNzKGJvb2xlYW4gYikge30KICBwdWJsaWMgdm9pZCBzZXREb21TdG9yYWdlRW5hYmxlZChib29sZWFuIGIpIHt9CiAgcHVibGljIHZvaWQgc2V0Q2FjaGVNb2RlKGludCBtb2RlKSB7fQp9Cg==
+package android.webkit;
+public class WebSettings {
+  public static final int LOAD_NO_CACHE = 2;
+  public void setJavaScriptEnabled(boolean b) {}
+  public void setAllowFileAccess(boolean b) {}
+  public void setDomStorageEnabled(boolean b) {}
+  public void setCacheMode(int mode) {}
+}

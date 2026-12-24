@@ -1,1 +1,9 @@
-cGFja2FnZSBhbmRyb2lkLm5ldDsKaW1wb3J0IGphdmEuaW8uKjsKcHVibGljIGNsYXNzIExvY2FsU29ja2V0IHsKICBwdWJsaWMgdm9pZCBjb25uZWN0KExvY2FsU29ja2V0QWRkcmVzcyBhKSB0aHJvd3MgSU9FeGNlcHRpb24ge30KICBwdWJsaWMgdm9pZCBzZXRTb1RpbWVvdXQoaW50IG1zKSB0aHJvd3MgSU9FeGNlcHRpb24ge30KICBwdWJsaWMgT3V0cHV0U3RyZWFtIGdldE91dHB1dFN0cmVhbSgpIHRocm93cyBJT0V4Y2VwdGlvbiB7IHJldHVybiBudWxsOyB9CiAgcHVibGljIElucHV0U3RyZWFtIGdldElucHV0U3RyZWFtKCkgdGhyb3dzIElPRXhjZXB0aW9uIHsgcmV0dXJuIG51bGw7IH0KICBwdWJsaWMgdm9pZCBjbG9zZSgpIHRocm93cyBJT0V4Y2VwdGlvbiB7fQp9Cg==
+package android.net;
+import java.io.*;
+public class LocalSocket {
+  public void connect(LocalSocketAddress a) throws IOException {}
+  public void setSoTimeout(int ms) throws IOException {}
+  public OutputStream getOutputStream() throws IOException { return null; }
+  public InputStream getInputStream() throws IOException { return null; }
+  public void close() throws IOException {}
+}

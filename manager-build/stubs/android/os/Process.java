@@ -1,1 +1,1 @@
-cGFja2FnZSBhbmRyb2lkLm9zOyBwdWJsaWMgY2xhc3MgUHJvY2VzcyB7IHB1YmxpYyBzdGF0aWMgaW50IG15VWlkKCkgeyByZXR1cm4gMDsgfSB9Cg==
+package android.os; public class Process { public static int myUid() { return 0; } }

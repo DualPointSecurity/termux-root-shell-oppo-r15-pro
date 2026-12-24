@@ -1,1 +1,2 @@
-cGFja2FnZSBhbmRyb2lkLmNvbnRlbnQucG07IGltcG9ydCBqYXZhLnV0aWwuTGlzdDsKcHVibGljIGNsYXNzIFBhY2thZ2VNYW5hZ2VyIHsgcHVibGljIExpc3Q8QXBwbGljYXRpb25JbmZvPiBnZXRJbnN0YWxsZWRBcHBsaWNhdGlvbnMoaW50IGZsYWdzKSB7IHJldHVybiBudWxsOyB9IH0K
+package android.content.pm; import java.util.List;
+public class PackageManager { public List<ApplicationInfo> getInstalledApplications(int flags) { return null; } }

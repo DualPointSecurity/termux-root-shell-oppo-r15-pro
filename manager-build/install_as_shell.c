@@ -1,1 +1,29 @@
-Ly8gUnVuIHBtIGFzIHNoZWxsIHVpZCAoMjAwMCkgd2l0aCB1OnI6c2hlbGw6czAgY29udGV4dCB0byBpbnN0YWxsIEFQS3MuCi8vIE11c3QgYmUgZXhlY3V0ZWQgYXMgdWlkIDAgd2l0aCBTRUxpbnV4IHBlcm1pc3NpdmUuCiNpbmNsdWRlIDxzdGRpby5oPgojaW5jbHVkZSA8dW5pc3RkLmg+CiNpbmNsdWRlIDxzdGRsaWIuaD4KI2luY2x1ZGUgPGVycm5vLmg+CiNpbmNsdWRlIDxzdHJpbmcuaD4KCmludCBtYWluKGludCBhcmdjLCBjaGFyICoqYXJndikgewogICAgRklMRSAqZiA9IGZvcGVuKCIvcHJvYy9zZWxmL2F0dHIvY3VycmVudCIsICJ3Iik7CiAgICBpZiAoZikgewogICAgICAgIGZwcmludGYoZiwgInU6cjpzaGVsbDpzMCIpOwogICAgICAgIGZjbG9zZShmKTsKICAgIH0KICAgIGlmIChzZXRnaWQoMjAwMCkgIT0gMCB8fCBzZXR1aWQoMjAwMCkgIT0gMCkgewogICAgICAgIGZwcmludGYoc3RkZXJyLCAic2V0dWlkKHNoZWxsKSBmYWlsZWQ6ICVzXG4iLCBzdHJlcnJvcihlcnJubykpOwogICAgICAgIHJldHVybiAxOwogICAgfQogICAgaW50IGV4cGxpY2l0ID0gKGFyZ2MgPiAxICYmIGFyZ3ZbMV1bMF0gPT0gJy8nKTsKICAgIGludCBhbSA9IChhcmdjID4gMSAmJiBzdHJjbXAoYXJndlsxXSwgImFtIikgPT0gMCk7CiAgICBjaGFyICoqYXJncyA9IG1hbGxvYygoc2l6ZV90KShhcmdjICsgMikgKiBzaXplb2YoY2hhciAqKSk7CiAgICBhcmdzWzBdID0gZXhwbGljaXQgPyBhcmd2WzFdIDogKGFtID8gIi9zeXN0ZW0vYmluL2FtIiA6ICIvc3lzdGVtL2Jpbi9wbSIpOwogICAgaW50IHN0YXJ0ID0gKGV4cGxpY2l0IHx8IGFtKSA/IDIgOiAxOwogICAgZm9yIChpbnQgaSA9IHN0YXJ0OyBpIDwgYXJnYzsgaSsrKSBhcmdzW2kgLSBzdGFydCArIDFdID0gYXJndltpXTsKICAgIGFyZ3NbYXJnYyAtIHN0YXJ0ICsgMV0gPSBOVUxMOwogICAgZXhlY3YoYXJnc1swXSwgYXJncyk7CiAgICBmcHJpbnRmKHN0ZGVyciwgImV4ZWN2IHBtIGZhaWxlZDogJXNcbiIsIHN0cmVycm9yKGVycm5vKSk7CiAgICByZXR1cm4gMTsKfQo=
+// Run pm as shell uid (2000) with u:r:shell:s0 context to install APKs.
+// Must be executed as uid 0 with SELinux permissive.
+#include <stdio.h>
+#include <unistd.h>
+#include <stdlib.h>
+#include <errno.h>
+#include <string.h>
+
+int main(int argc, char **argv) {
+    FILE *f = fopen("/proc/self/attr/current", "w");
+    if (f) {
+        fprintf(f, "u:r:shell:s0");
+        fclose(f);
+    }
+    if (setgid(2000) != 0 || setuid(2000) != 0) {
+        fprintf(stderr, "setuid(shell) failed: %s\n", strerror(errno));
+        return 1;
+    }
+    int explicit = (argc > 1 && argv[1][0] == '/');
+    int am = (argc > 1 && strcmp(argv[1], "am") == 0);
+    char **args = malloc((size_t)(argc + 2) * sizeof(char *));
+    args[0] = explicit ? argv[1] : (am ? "/system/bin/am" : "/system/bin/pm");
+    int start = (explicit || am) ? 2 : 1;
+    for (int i = start; i < argc; i++) args[i - start + 1] = argv[i];
+    args[argc - start + 1] = NULL;
+    execv(args[0], args);
+    fprintf(stderr, "execv pm failed: %s\n", strerror(errno));
+    return 1;
+}

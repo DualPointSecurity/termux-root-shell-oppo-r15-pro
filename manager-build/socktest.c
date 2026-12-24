@@ -1,1 +1,16 @@
-I2luY2x1ZGUgPHN5cy9zb2NrZXQuaD4KI2luY2x1ZGUgPHN5cy91bi5oPgojaW5jbHVkZSA8dW5pc3RkLmg+CiNpbmNsdWRlIDxzdGRpby5oPgojaW5jbHVkZSA8c3RyaW5nLmg+CmludCBtYWluKHZvaWQpIHsKICAgIGludCBmZCA9IHNvY2tldChBRl9VTklYLCBTT0NLX1NUUkVBTSwgMCk7CiAgICBzdHJ1Y3Qgc29ja2FkZHJfdW4gYTsgbWVtc2V0KCZhLDAsc2l6ZW9mKGEpKTsKICAgIGEuc3VuX2ZhbWlseT1BRl9VTklYOyBzdHJjcHkoYS5zdW5fcGF0aCwiL2RhdGEvbG9jYWwvdG1wLy5yb290c2gvcm9vdGQuc29jayIpOwogICAgaWYgKGNvbm5lY3QoZmQsKHN0cnVjdCBzb2NrYWRkciopJmEsc2l6ZW9mKGEpKTwwKXtwZXJyb3IoImNvbm5lY3QiKTtyZXR1cm4gMTt9CiAgICBpZiAod3JpdGUoZmQsIlNUQVRVU1xuIiw3KSE9Nyl7cGVycm9yKCJ3cml0ZSIpO3JldHVybiAyO30KICAgIGNoYXIgYnVmWzEwMjRdOyBzc2l6ZV90IG49cmVhZChmZCxidWYsc2l6ZW9mKGJ1ZiktMSk7CiAgICBpZiAobjwwKXtwZXJyb3IoInJlYWQiKTtyZXR1cm4gMzt9CiAgICBidWZbbl09MDsgcHJpbnRmKCJSRVNQKCVkKTogJXNcbiIsKGludCluLGJ1Zik7CiAgICBjbG9zZShmZCk7IHJldHVybiAwOwp9Cg==
+#include <sys/socket.h>
+#include <sys/un.h>
+#include <unistd.h>
+#include <stdio.h>
+#include <string.h>
+int main(void) {
+    int fd = socket(AF_UNIX, SOCK_STREAM, 0);
+    struct sockaddr_un a; memset(&a,0,sizeof(a));
+    a.sun_family=AF_UNIX; strcpy(a.sun_path,"/data/local/tmp/.rootsh/rootd.sock");
+    if (connect(fd,(struct sockaddr*)&a,sizeof(a))<0){perror("connect");return 1;}
+    if (write(fd,"STATUS\n",7)!=7){perror("write");return 2;}
+    char buf[1024]; ssize_t n=read(fd,buf,sizeof(buf)-1);
+    if (n<0){perror("read");return 3;}
+    buf[n]=0; printf("RESP(%d): %s\n",(int)n,buf);
+    close(fd); return 0;
+}

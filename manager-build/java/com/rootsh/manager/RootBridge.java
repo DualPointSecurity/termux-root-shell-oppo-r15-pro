@@ -1,1 +1,211 @@
-cGFja2FnZSBjb20ucm9vdHNoLm1hbmFnZXI7CgppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHk7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dDsKaW1wb3J0IGFuZHJvaWQuY29udGVudC5wbS5BcHBsaWNhdGlvbkluZm87CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQucG0uUGFja2FnZU1hbmFnZXI7CmltcG9ydCBhbmRyb2lkLm5ldC5Mb2NhbFNvY2tldDsKaW1wb3J0IGFuZHJvaWQubmV0LkxvY2FsU29ja2V0QWRkcmVzczsKaW1wb3J0IGFuZHJvaWQub3MuUHJvY2VzczsKaW1wb3J0IGFuZHJvaWQuc3lzdGVtLk9zOwppbXBvcnQgYW5kcm9pZC5zeXN0ZW0uU3RydWN0UG9sbGZkOwppbXBvcnQgYW5kcm9pZC53ZWJraXQuSmF2YXNjcmlwdEludGVyZmFjZTsKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYlZpZXc7CgppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlPdXRwdXRTdHJlYW07CmltcG9ydCBqYXZhLmlvLkZpbGU7CmltcG9ydCBqYXZhLmlvLkZpbGVEZXNjcmlwdG9yOwppbXBvcnQgamF2YS5pby5GaWxlT3V0cHV0U3RyZWFtOwppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbTsKaW1wb3J0IGphdmEudXRpbC5MaXN0OwppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuRXhlY3V0b3JTZXJ2aWNlOwppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuRXhlY3V0b3JzOwppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuVGltZVVuaXQ7CgpwdWJsaWMgY2xhc3MgUm9vdEJyaWRnZSB7CiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBTdHJpbmcgU09DS0VUID0gIi9kYXRhL2xvY2FsL3RtcC8ucm9vdHNoL3Jvb3RkLnNvY2siOwogICAgcHJpdmF0ZSBmaW5hbCBDb250ZXh0IGN0eDsKICAgIHByaXZhdGUgZmluYWwgUnVubmFibGUgb25SZWFkeTsKICAgIHByaXZhdGUgZmluYWwgRXhlY3V0b3JTZXJ2aWNlIHBvb2wgPSBFeGVjdXRvcnMubmV3Rml4ZWRUaHJlYWRQb29sKDIsIG5ldyBqYXZhLnV0aWwuY29uY3VycmVudC5UaHJlYWRGYWN0b3J5KCkgewogICAgICAgIHB1YmxpYyBUaHJlYWQgbmV3VGhyZWFkKFJ1bm5hYmxlIHIpIHsgcmV0dXJuIG5ldyBUaHJlYWQociwgInJvb3RpbyIpOyB9CiAgICB9KTsKICAgIHByaXZhdGUgdm9sYXRpbGUgV2ViVmlldyB3ZWI7CiAgICBwcml2YXRlIHZvbGF0aWxlIFN0cmluZyBhcHBzQ2FjaGUgPSAiW10iOwoKICAgIHB1YmxpYyBSb290QnJpZGdlKENvbnRleHQgY3R4LCBSdW5uYWJsZSBvblJlYWR5KSB7IHRoaXMuY3R4ID0gY3R4OyB0aGlzLm9uUmVhZHkgPSBvblJlYWR5OyB9CgogICAgcHVibGljIHZvaWQgc2V0V2ViVmlldyhXZWJWaWV3IHcpIHsgdGhpcy53ZWIgPSB3OyB9CgogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIHB1YmxpYyB2b2lkIHJlYWR5KCkgewogICAgICAgIGFuZHJvaWQudXRpbC5Mb2cuaSgiUm9vdE1nciIsICJyZWFkeSgpIGNhbGxlZCIpOwogICAgICAgIGlmIChvblJlYWR5ICE9IG51bGwpICgoQWN0aXZpdHkpIGN0eCkucnVuT25VaVRocmVhZChvblJlYWR5KTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBwcmV3YXJtQXBwcygpIHsKICAgICAgICB0cnkgeyBhcHBzQ2FjaGUgPSBidWlsZEFwcHMoKTsgfSBjYXRjaCAoRXhjZXB0aW9uIGlnbm9yZWQpIHt9CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIGRlYnVnKFN0cmluZyBzKSB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgRmlsZSBmID0gbmV3IEZpbGUoY3R4LmdldEV4dGVybmFsRmlsZXNEaXIobnVsbCksICJkZWJ1Zy5sb2ciKTsKICAgICAgICAgICAgRmlsZU91dHB1dFN0cmVhbSBvcyA9IG5ldyBGaWxlT3V0cHV0U3RyZWFtKGYsIHRydWUpOwogICAgICAgICAgICBvcy53cml0ZSgoU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkgKyAiICIgKyBzICsgIlxuIikuZ2V0Qnl0ZXMoIlVURi04IikpOwogICAgICAgICAgICBvcy5jbG9zZSgpOwogICAgICAgIH0gY2F0Y2ggKEV4Y2VwdGlvbiBpZ25vcmVkKSB7fQogICAgfQoKICAgIC8vIFNpbmdsZSBzaG9ydCBhdHRlbXB0OyByb290ZCBhbnN3ZXJzIGluIG1pbGxpc2Vjb25kcywgc28gOTAwbXMgaXMgcGxlbnR5LgogICAgLy8gTmV2ZXIgYmxvY2tzIHRoZSBKUyB0aHJlYWQgKGNhbGxlcnMgdXNlIGFzeW5jKCkpLgogICAgcHJpdmF0ZSBTdHJpbmcgcmVxUmF3KFN0cmluZyBsaW5lKSB7CiAgICAgICAgTG9jYWxTb2NrZXQgcyA9IG5ldyBMb2NhbFNvY2tldCgpOwogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHMuY29ubmVjdChuZXcgTG9jYWxTb2NrZXRBZGRyZXNzKFNPQ0tFVCwgTG9jYWxTb2NrZXRBZGRyZXNzLk5hbWVzcGFjZS5GSUxFU1lTVEVNKSk7CiAgICAgICAgICAgIEZpbGVEZXNjcmlwdG9yIGZkID0gcy5nZXRGaWxlRGVzY3JpcHRvcigpOwogICAgICAgICAgICBieXRlW10gY21kID0gKGxpbmUgKyAiXG4iKS5nZXRCeXRlcygiVVRGLTgiKTsKICAgICAgICAgICAgaW50IG9mZiA9IDA7CiAgICAgICAgICAgIHdoaWxlIChvZmYgPCBjbWQubGVuZ3RoKSBvZmYgKz0gT3Mud3JpdGUoZmQsIGNtZCwgb2ZmLCBjbWQubGVuZ3RoIC0gb2ZmKTsKICAgICAgICAgICAgQnl0ZUFycmF5T3V0cHV0U3RyZWFtIGJ1ZiA9IG5ldyBCeXRlQXJyYXlPdXRwdXRTdHJlYW0oKTsKICAgICAgICAgICAgYnl0ZVtdIGIgPSBuZXcgYnl0ZVs0MDk2XTsKICAgICAgICAgICAgbG9uZyBkZWFkbGluZSA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpICsgOTAwOwogICAgICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICAgICAgU3RydWN0UG9sbGZkIHAgPSBuZXcgU3RydWN0UG9sbGZkKCk7CiAgICAgICAgICAgICAgICBwLmZkID0gZmQ7CiAgICAgICAgICAgICAgICBwLmV2ZW50cyA9IChzaG9ydCkgMTsgLy8gUE9MTElOCiAgICAgICAgICAgICAgICBpbnQgbGVmdCA9IChpbnQpIE1hdGgubWF4KDAsIGRlYWRsaW5lIC0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkpOwogICAgICAgICAgICAgICAgaWYgKGxlZnQgPT0gMCkgYnJlYWs7CiAgICAgICAgICAgICAgICBpbnQgcHIgPSBPcy5wb2xsKG5ldyBTdHJ1Y3RQb2xsZmRbXXtwfSwgbGVmdCk7CiAgICAgICAgICAgICAgICBpZiAocHIgPD0gMCkgYnJlYWs7CiAgICAgICAgICAgICAgICBpbnQgbiA9IE9zLnJlYWQoZmQsIGIsIDAsIGIubGVuZ3RoKTsKICAgICAgICAgICAgICAgIGlmIChuIDw9IDApIGJyZWFrOwogICAgICAgICAgICAgICAgYnVmLndyaXRlKGIsIDAsIG4pOwogICAgICAgICAgICAgICAgaWYgKGJ1Zi5zaXplKCkgPiAyNjIxNDQpIGJyZWFrOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBidWYuc2l6ZSgpID4gMCA/IGJ1Zi50b1N0cmluZygiVVRGLTgiKSA6ICItMVxubm8gcmVzcG9uc2UiOwogICAgICAgIH0gY2F0Y2ggKEV4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgIHJldHVybiAiLTFcbiIgKyBlOwogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIHRyeSB7IHMuY2xvc2UoKTsgfSBjYXRjaCAoRXhjZXB0aW9uIGlnbm9yZWQpIHt9CiAgICAgICAgfQogICAgfQoKICAgIC8vIExlZ2FjeSBzeW5jaHJvbm91cyBBUEkgKHVzZWQgaW50ZXJuYWxseSBieSBib290KCkpLgogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIHB1YmxpYyBTdHJpbmcgcmVxKFN0cmluZyBsaW5lKSB7IHJldHVybiByZXFSYXcobGluZSk7IH0KCiAgICAvLyBOb24tYmxvY2tpbmcgQVBJOiByZXN1bHQgZGVsaXZlcmVkIHZpYSB3aW5kb3cuX19yb290Q2IoaWQsIHJlc3VsdCkuCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgcHVibGljIHZvaWQgYXN5bmMoZmluYWwgU3RyaW5nIGxpbmUsIGZpbmFsIGludCBpZCkgewogICAgICAgIHBvb2wuZXhlY3V0ZShuZXcgUnVubmFibGUoKSB7CiAgICAgICAgICAgIHB1YmxpYyB2b2lkIHJ1bigpIHsKICAgICAgICAgICAgICAgIGZpbmFsIFN0cmluZyByZXMgPSByZXFSYXcobGluZSk7CiAgICAgICAgICAgICAgICBmaW5hbCBXZWJWaWV3IHcgPSB3ZWI7CiAgICAgICAgICAgICAgICBpZiAodyAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgKChBY3Rpdml0eSkgY3R4KS5ydW5PblVpVGhyZWFkKG5ldyBSdW5uYWJsZSgpIHsKICAgICAgICAgICAgICAgICAgICAgICAgcHVibGljIHZvaWQgcnVuKCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB3LmV2YWx1YXRlSmF2YXNjcmlwdCgid2luZG93Ll9fcm9vdENiKCIgKyBpZCArICIsIiArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvcmcuanNvbi5KU09OT2JqZWN0LnF1b3RlKHJlcykgKyAiKSIsIG51bGwpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGlnbm9yZWQpIHt9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9KTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0pOwogICAgfQoKICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBwdWJsaWMgU3RyaW5nIGFwcHMoKSB7CiAgICAgICAgaWYgKCJbXSIuZXF1YWxzKGFwcHNDYWNoZSkpIHByZXdhcm1BcHBzKCk7CiAgICAgICAgcmV0dXJuIGFwcHNDYWNoZTsKICAgIH0KCiAgICBwcml2YXRlIFN0cmluZyBidWlsZEFwcHMoKSB7CiAgICAgICAgUGFja2FnZU1hbmFnZXIgcG0gPSBjdHguZ2V0UGFja2FnZU1hbmFnZXIoKTsKICAgICAgICBMaXN0PEFwcGxpY2F0aW9uSW5mbz4gbGlzdCA9IHBtLmdldEluc3RhbGxlZEFwcGxpY2F0aW9ucygwKTsKICAgICAgICBTdHJpbmdCdWlsZGVyIHNiID0gbmV3IFN0cmluZ0J1aWxkZXIoIlsiKTsKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IGxpc3Quc2l6ZSgpOyBpKyspIHsKICAgICAgICAgICAgQXBwbGljYXRpb25JbmZvIGFpID0gbGlzdC5nZXQoaSk7CiAgICAgICAgICAgIENoYXJTZXF1ZW5jZSBjcyA9IGFpLmxvYWRMYWJlbChwbSk7CiAgICAgICAgICAgIFN0cmluZyBsYWJlbCA9IChjcyA9PSBudWxsKSA/IGFpLnBhY2thZ2VOYW1lIDogY3MudG9TdHJpbmcoKTsKICAgICAgICAgICAgaWYgKGkgPiAwKSBzYi5hcHBlbmQoJywnKTsKICAgICAgICAgICAgc2IuYXBwZW5kKCJ7XCJsYWJlbFwiOlwiIikuYXBwZW5kKGVzYyhsYWJlbCkpCiAgICAgICAgICAgICAgLmFwcGVuZCgiXCIsXCJwa2dcIjpcIiIpLmFwcGVuZChlc2MoYWkucGFja2FnZU5hbWUpKQogICAgICAgICAgICAgIC5hcHBlbmQoIlwiLFwidWlkXCI6IikuYXBwZW5kKGFpLnVpZCkKICAgICAgICAgICAgICAuYXBwZW5kKCIsXCJzeXNcIjoiKS5hcHBlbmQoKGFpLmZsYWdzICYgQXBwbGljYXRpb25JbmZvLkZMQUdfU1lTVEVNKSAhPSAwID8gMSA6IDApCiAgICAgICAgICAgICAgLmFwcGVuZCgnfScpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gc2IuYXBwZW5kKCddJykudG9TdHJpbmcoKTsKICAgIH0KCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgcHVibGljIFN0cmluZyBib290KCkgewogICAgICAgIGZpbmFsIEZpbGUgZGlyID0gbmV3IEZpbGUoY3R4LmdldEZpbGVzRGlyKCksICJyb290cGFjayIpOwogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGlmICghZGlyLmV4aXN0cygpICYmICFkaXIubWtkaXJzKCkpIHJldHVybiAiZXJyOiBjYW5ub3QgY3JlYXRlICIgKyBkaXI7CiAgICAgICAgICAgIFN0cmluZ1tdIGZpbGVzID0geyJrZ3Jvb3QiLCAicm9vdGQiLCAiYm9vdC5zaCIsICJzb2NrcGluZyIsICJjbG9zZWZkcyJ9OwogICAgICAgICAgICBmb3IgKFN0cmluZyBmIDogZmlsZXMpIHsKICAgICAgICAgICAgICAgIEZpbGUgZHN0ID0gbmV3IEZpbGUoZGlyLCBmKTsKICAgICAgICAgICAgICAgIElucHV0U3RyZWFtIGlzID0gY3R4LmdldEFzc2V0cygpLm9wZW4oInJvb3RwYWNrLyIgKyBmKTsKICAgICAgICAgICAgICAgIEZpbGVPdXRwdXRTdHJlYW0gb3MgPSBuZXcgRmlsZU91dHB1dFN0cmVhbShkc3QpOwogICAgICAgICAgICAgICAgYnl0ZVtdIGIgPSBuZXcgYnl0ZVs4MTkyXTsKICAgICAgICAgICAgICAgIGludCBuOwogICAgICAgICAgICAgICAgd2hpbGUgKChuID0gaXMucmVhZChiKSkgPiAwKSBvcy53cml0ZShiLCAwLCBuKTsKICAgICAgICAgICAgICAgIGlzLmNsb3NlKCk7CiAgICAgICAgICAgICAgICBvcy5jbG9zZSgpOwogICAgICAgICAgICAgICAgZHN0LnNldFJlYWRhYmxlKHRydWUsIGZhbHNlKTsKICAgICAgICAgICAgICAgIGRzdC5zZXRFeGVjdXRhYmxlKHRydWUsIGZhbHNlKTsKICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKEV4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgIHJldHVybiAiZXJyOiAiICsgZTsKICAgICAgICB9CgogICAgICAgIG5ldyBUaHJlYWQobmV3IFJ1bm5hYmxlKCkgewogICAgICAgICAgICBwdWJsaWMgdm9pZCBydW4oKSB7CiAgICAgICAgICAgICAgICBmb3IgKGludCBpID0gMTsgaSA8PSAxNDsgaSsrKSB7CiAgICAgICAgICAgICAgICAgICAgZGVidWcoIkJPT1QgYXR0ZW1wdCAiICsgaSk7CiAgICAgICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICAgICAgU3RyaW5nIGNtZCA9IGRpci5nZXRBYnNvbHV0ZVBhdGgoKSArICIvYm9vdC5zaCAiICsgUHJvY2Vzcy5teVVpZCgpICsgIiAiICsgY3R4LmdldFBhY2thZ2VOYW1lKCk7CiAgICAgICAgICAgICAgICAgICAgICAgIFByb2Nlc3NCdWlsZGVyIHBiID0gbmV3IFByb2Nlc3NCdWlsZGVyKGRpci5nZXRBYnNvbHV0ZVBhdGgoKSArICIva2dyb290IiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAiLS1hdHRlbXB0cyIsICI0IiwgIi0tdGltZW91dCIsICIxMDAwIiwgIi0tY2hpbGQtd2FpdC1tcyIsICIxMDAwIik7CiAgICAgICAgICAgICAgICAgICAgICAgIHBiLmVudmlyb25tZW50KCkucHV0KCJLR19DTUQiLCBjbWQpOwogICAgICAgICAgICAgICAgICAgICAgICBwYi5yZWRpcmVjdEVycm9yU3RyZWFtKHRydWUpOwogICAgICAgICAgICAgICAgICAgICAgICBwYi5yZWRpcmVjdE91dHB1dChuZXcgRmlsZShjdHguZ2V0RmlsZXNEaXIoKSwgImtncm9vdC1hdHRlbXB0LmxvZyIpKTsKICAgICAgICAgICAgICAgICAgICAgICAgamF2YS5sYW5nLlByb2Nlc3MgcCA9IHBiLnN0YXJ0KCk7CiAgICAgICAgICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoIXAud2FpdEZvcigzMCwgVGltZVVuaXQuU0VDT05EUykpIHAuZGVzdHJveSgpOwogICAgICAgICAgICAgICAgICAgICAgICB9IGNhdGNoIChJbnRlcnJ1cHRlZEV4Y2VwdGlvbiBpZSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgcC5kZXN0cm95KCk7CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgcC5kZXN0cm95KCk7CiAgICAgICAgICAgICAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgZGVidWcoIkJPT1QgbGF1bmNoIGVycjogIiArIGUpOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBmb3IgKGludCB3ID0gMDsgdyA8IDEyOyB3KyspIHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHJlcVJhdygiU1RBVFVTIikuc3RhcnRzV2l0aCgiMCAiKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgZGVidWcoIkJPT1Qgc3VjY2VzcyBhdCBhdHRlbXB0ICIgKyBpKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB0cnkgeyBUaHJlYWQuc2xlZXAoNTAwKTsgfSBjYXRjaCAoSW50ZXJydXB0ZWRFeGNlcHRpb24gaWdub3JlZCkge30KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgdHJ5IHsgVGhyZWFkLnNsZWVwKDYwMCk7IH0gY2F0Y2ggKEludGVycnVwdGVkRXhjZXB0aW9uIGlnbm9yZWQpIHt9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBkZWJ1ZygiQk9PVCBleGhhdXN0ZWQiKTsKICAgICAgICAgICAgfQogICAgICAgIH0sICJyb290Ym9vdCIpLnN0YXJ0KCk7CiAgICAgICAgcmV0dXJuICJvayBsYXVuY2hlZCI7CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgU3RyaW5nIGVzYyhTdHJpbmcgcykgewogICAgICAgIFN0cmluZ0J1aWxkZXIgc2IgPSBuZXcgU3RyaW5nQnVpbGRlcigpOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgcy5sZW5ndGgoKTsgaSsrKSB7CiAgICAgICAgICAgIGNoYXIgYyA9IHMuY2hhckF0KGkpOwogICAgICAgICAgICBpZiAoYyA9PSAnIicgfHwgYyA9PSAnXFwnKSBzYi5hcHBlbmQoJ1xcJykuYXBwZW5kKGMpOwogICAgICAgICAgICBlbHNlIGlmIChjID09ICdcbicpIHNiLmFwcGVuZCgiXFxuIik7CiAgICAgICAgICAgIGVsc2UgaWYgKGMgPT0gJ1xyJykgc2IuYXBwZW5kKCJcXHIiKTsKICAgICAgICAgICAgZWxzZSBpZiAoYyA8IDMyKSBzYi5hcHBlbmQoJyAnKTsKICAgICAgICAgICAgZWxzZSBzYi5hcHBlbmQoYyk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBzYi50b1N0cmluZygpOwogICAgfQp9Cg==
+package com.rootsh.manager;
+
+import android.app.Activity;
+import android.content.Context;
+import android.content.pm.ApplicationInfo;
+import android.content.pm.PackageManager;
+import android.net.LocalSocket;
+import android.net.LocalSocketAddress;
+import android.os.Process;
+import android.system.Os;
+import android.system.StructPollfd;
+import android.webkit.JavascriptInterface;
+import android.webkit.WebView;
+
+import java.io.ByteArrayOutputStream;
+import java.io.File;
+import java.io.FileDescriptor;
+import java.io.FileOutputStream;
+import java.io.InputStream;
+import java.util.List;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.TimeUnit;
+
+public class RootBridge {
+    private static final String SOCKET = "/data/local/tmp/.rootsh/rootd.sock";
+    private final Context ctx;
+    private final Runnable onReady;
+    private final ExecutorService pool = Executors.newFixedThreadPool(2, new java.util.concurrent.ThreadFactory() {
+        public Thread newThread(Runnable r) { return new Thread(r, "rootio"); }
+    });
+    private volatile WebView web;
+    private volatile String appsCache = "[]";
+
+    public RootBridge(Context ctx, Runnable onReady) { this.ctx = ctx; this.onReady = onReady; }
+
+    public void setWebView(WebView w) { this.web = w; }
+
+    @JavascriptInterface
+    public void ready() {
+        android.util.Log.i("RootMgr", "ready() called");
+        if (onReady != null) ((Activity) ctx).runOnUiThread(onReady);
+    }
+
+    public void prewarmApps() {
+        try { appsCache = buildApps(); } catch (Exception ignored) {}
+    }
+
+    private void debug(String s) {
+        try {
+            File f = new File(ctx.getExternalFilesDir(null), "debug.log");
+            FileOutputStream os = new FileOutputStream(f, true);
+            os.write((System.currentTimeMillis() + " " + s + "\n").getBytes("UTF-8"));
+            os.close();
+        } catch (Exception ignored) {}
+    }
+
+    // Single short attempt; rootd answers in milliseconds, so 900ms is plenty.
+    // Never blocks the JS thread (callers use async()).
+    private String reqRaw(String line) {
+        LocalSocket s = new LocalSocket();
+        try {
+            s.connect(new LocalSocketAddress(SOCKET, LocalSocketAddress.Namespace.FILESYSTEM));
+            FileDescriptor fd = s.getFileDescriptor();
+            byte[] cmd = (line + "\n").getBytes("UTF-8");
+            int off = 0;
+            while (off < cmd.length) off += Os.write(fd, cmd, off, cmd.length - off);
+            ByteArrayOutputStream buf = new ByteArrayOutputStream();
+            byte[] b = new byte[4096];
+            long deadline = System.currentTimeMillis() + 900;
+            while (true) {
+                StructPollfd p = new StructPollfd();
+                p.fd = fd;
+                p.events = (short) 1; // POLLIN
+                int left = (int) Math.max(0, deadline - System.currentTimeMillis());
+                if (left == 0) break;
+                int pr = Os.poll(new StructPollfd[]{p}, left);
+                if (pr <= 0) break;
+                int n = Os.read(fd, b, 0, b.length);
+                if (n <= 0) break;
+                buf.write(b, 0, n);
+                if (buf.size() > 262144) break;
+            }
+            return buf.size() > 0 ? buf.toString("UTF-8") : "-1\nno response";
+        } catch (Exception e) {
+            return "-1\n" + e;
+        } finally {
+            try { s.close(); } catch (Exception ignored) {}
+        }
+    }
+
+    // Legacy synchronous API (used internally by boot()).
+    @JavascriptInterface
+    public String req(String line) { return reqRaw(line); }
+
+    // Non-blocking API: result delivered via window.__rootCb(id, result).
+    @JavascriptInterface
+    public void async(final String line, final int id) {
+        pool.execute(new Runnable() {
+            public void run() {
+                final String res = reqRaw(line);
+                final WebView w = web;
+                if (w != null) {
+                    ((Activity) ctx).runOnUiThread(new Runnable() {
+                        public void run() {
+                            try {
+                                w.evaluateJavascript("window.__rootCb(" + id + "," +
+                                        org.json.JSONObject.quote(res) + ")", null);
+                            } catch (Exception ignored) {}
+                        }
+                    });
+                }
+            }
+        });
+    }
+
+    @JavascriptInterface
+    public String apps() {
+        if ("[]".equals(appsCache)) prewarmApps();
+        return appsCache;
+    }
+
+    private String buildApps() {
+        PackageManager pm = ctx.getPackageManager();
+        List<ApplicationInfo> list = pm.getInstalledApplications(0);
+        StringBuilder sb = new StringBuilder("[");
+        for (int i = 0; i < list.size(); i++) {
+            ApplicationInfo ai = list.get(i);
+            CharSequence cs = ai.loadLabel(pm);
+            String label = (cs == null) ? ai.packageName : cs.toString();
+            if (i > 0) sb.append(',');
+            sb.append("{\"label\":\"").append(esc(label))
+              .append("\",\"pkg\":\"").append(esc(ai.packageName))
+              .append("\",\"uid\":").append(ai.uid)
+              .append(",\"sys\":").append((ai.flags & ApplicationInfo.FLAG_SYSTEM) != 0 ? 1 : 0)
+              .append('}');
+        }
+        return sb.append(']').toString();
+    }
+
+    @JavascriptInterface
+    public String boot() {
+        final File dir = new File(ctx.getFilesDir(), "rootpack");
+        try {
+            if (!dir.exists() && !dir.mkdirs()) return "err: cannot create " + dir;
+            String[] files = {"kgroot", "rootd", "boot.sh", "sockping", "closefds"};
+            for (String f : files) {
+                File dst = new File(dir, f);
+                InputStream is = ctx.getAssets().open("rootpack/" + f);
+                FileOutputStream os = new FileOutputStream(dst);
+                byte[] b = new byte[8192];
+                int n;
+                while ((n = is.read(b)) > 0) os.write(b, 0, n);
+                is.close();
+                os.close();
+                dst.setReadable(true, false);
+                dst.setExecutable(true, false);
+            }
+        } catch (Exception e) {
+            return "err: " + e;
+        }
+
+        new Thread(new Runnable() {
+            public void run() {
+                for (int i = 1; i <= 14; i++) {
+                    debug("BOOT attempt " + i);
+                    try {
+                        String cmd = dir.getAbsolutePath() + "/boot.sh " + Process.myUid() + " " + ctx.getPackageName();
+                        ProcessBuilder pb = new ProcessBuilder(dir.getAbsolutePath() + "/kgroot",
+                                "--attempts", "4", "--timeout", "1000", "--child-wait-ms", "1000");
+                        pb.environment().put("KG_CMD", cmd);
+                        pb.redirectErrorStream(true);
+                        pb.redirectOutput(new File(ctx.getFilesDir(), "kgroot-attempt.log"));
+                        java.lang.Process p = pb.start();
+                        try {
+                            if (!p.waitFor(30, TimeUnit.SECONDS)) p.destroy();
+                        } catch (InterruptedException ie) {
+                            p.destroy();
+                        }
+                        p.destroy();
+                    } catch (Exception e) {
+                        debug("BOOT launch err: " + e);
+                    }
+                    for (int w = 0; w < 12; w++) {
+                        if (reqRaw("STATUS").startsWith("0 ")) {
+                            debug("BOOT success at attempt " + i);
+                            return;
+                        }
+                        try { Thread.sleep(500); } catch (InterruptedException ignored) {}
+                    }
+                    try { Thread.sleep(600); } catch (InterruptedException ignored) {}
+                }
+                debug("BOOT exhausted");
+            }
+        }, "rootboot").start();
+        return "ok launched";
+    }
+
+    private static String esc(String s) {
+        StringBuilder sb = new StringBuilder();
+        for (int i = 0; i < s.length(); i++) {
+            char c = s.charAt(i);
+            if (c == '"' || c == '\\') sb.append('\\').append(c);
+            else if (c == '\n') sb.append("\\n");
+            else if (c == '\r') sb.append("\\r");
+            else if (c < 32) sb.append(' ');
+            else sb.append(c);
+        }
+        return sb.toString();
+    }
+}

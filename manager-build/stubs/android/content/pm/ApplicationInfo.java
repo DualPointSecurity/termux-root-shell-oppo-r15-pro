@@ -1,1 +1,6 @@
-cGFja2FnZSBhbmRyb2lkLmNvbnRlbnQucG07CnB1YmxpYyBjbGFzcyBBcHBsaWNhdGlvbkluZm8gewogIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IEZMQUdfU1lTVEVNID0gMTsKICBwdWJsaWMgU3RyaW5nIHBhY2thZ2VOYW1lOyBwdWJsaWMgaW50IHVpZDsgcHVibGljIGludCBmbGFnczsKICBwdWJsaWMgQ2hhclNlcXVlbmNlIGxvYWRMYWJlbChQYWNrYWdlTWFuYWdlciBwbSkgeyByZXR1cm4gbnVsbDsgfQp9Cg==
+package android.content.pm;
+public class ApplicationInfo {
+  public static final int FLAG_SYSTEM = 1;
+  public String packageName; public int uid; public int flags;
+  public CharSequence loadLabel(PackageManager pm) { return null; }
+}

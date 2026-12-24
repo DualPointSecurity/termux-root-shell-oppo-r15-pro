@@ -1,1 +1,3 @@
-cGFja2FnZSBhbmRyb2lkLmNvbnRlbnQucmVzOwppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbTsKcHVibGljIGNsYXNzIEFzc2V0TWFuYWdlciB7IHB1YmxpYyBJbnB1dFN0cmVhbSBvcGVuKFN0cmluZyBwYXRoKSB0aHJvd3MgRXhjZXB0aW9uIHsgcmV0dXJuIG51bGw7IH0gfQo=
+package android.content.res;
+import java.io.InputStream;
+public class AssetManager { public InputStream open(String path) throws Exception { return null; } }
